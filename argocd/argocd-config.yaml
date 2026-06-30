@@ -1,0 +1,16 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: basic-service-app
+spec:
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: default
+  source:
+    repoURL: https://github.com/your-repo/basic-service
+    targetRevision: HEAD
+    path: microservices/basic-service
+  syncPolicy:
+    automated:
+      selfHeal: true
+      prune: true

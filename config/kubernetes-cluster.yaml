@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: kubernetes-cluster-config
+data:
+  cluster-config: |
+    # Configuración del cluster de Kubernetes
